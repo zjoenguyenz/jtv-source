@@ -32,11 +32,11 @@
   {
    "id": "sextop1",
    "name": "Sextop1",
-   "version": "2.0.5",
+   "version": "2.0.6",
    "scriptUrl": "https://raw.githubusercontent.com/zjoenguyenz/jtv-source/main/plugins/mod04.js",
-   "iconUrl": "https://sextop1.gift/favicon.ico",
+   "iconUrl": "https://sextop1.fail/favicon.ico",
    "adult": true,
-   "baseUrl": "https://sextop1.gift"
+   "baseUrl": "https://sextop1.fail"
   },
   {
    "id": "topxx",
