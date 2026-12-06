@@ -18,7 +18,7 @@
    "iconUrl": "https://raw.githubusercontent.com/zjoenguyenz/jtv-source/main/icons/mod02.ico",
    "adult": true,
    "baseUrl": "https://123av.com",
-   "relayBase": "http://192.168.68.59:8797/r/727da8975ab9e3c1"
+   "relayBase": "http://wallydata.duckdns.org:8797/r/727da8975ab9e3c1"
   },
   {
    "id": "avdbapi",
