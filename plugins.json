@@ -58,11 +58,11 @@
   {
    "id": "vlxx",
    "name": "VLXX",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "scriptUrl": "https://raw.githubusercontent.com/zjoenguyenz/jtv-source/main/plugins/mod07.js",
-   "iconUrl": "https://vlxx.net/favicon.ico",
+   "iconUrl": "https://vlxx.limo/favicon.ico",
    "adult": true,
-   "baseUrl": "https://vlxx.net"
+   "baseUrl": "https://vlxx.limo"
   },
   {
    "id": "njav",
